@@ -69,7 +69,7 @@
     fil: {
       'June 30, 2025 – Present': 'Hunyo 30, 2025 – Kasalukuyan',
       '1700–1710 (Founding & Mission Settlement)': '1700–1710 (Pagkakatatag at Misyon)',
-      '1812 & 1837 (Parish & Transfer to Tarlac)': '1812 at 1837 (Parokya at Paglipat sa Tarlac)',
+      '1812–1873 (Parish & Province of Tarlac)': '1812–1873 (Parokya at Lalawigan ng Tarlac)',
       '1896–1899 (Philippine Revolution)': '1896–1899 (Rebolusyong Pilipino)',
       '1941–1945 (WWII & Aeta Squadron 30)': '1941–1945 (WWII at Aeta Squadron 30)',
       'Feb. 25, 1986 (The Bamban Barricade)': 'Peb. 25, 1986 (Ang Barikada sa Bamban)',
@@ -79,7 +79,7 @@
     kap: {
       'June 30, 2025 – Present': 'Hunyo 30, 2025 – Ngeni',
       '1700–1710 (Founding & Mission Settlement)': '1700–1710 (Pangatatag ning Balen)',
-      '1812 & 1837 (Parish & Transfer to Tarlac)': '1812 at 1837 (Parokya at Pamanlipat king Tarlac)',
+      '1812–1873 (Parish & Province of Tarlac)': '1812–1873 (Parokya at Probinsya ning Tarlac)',
       '1896–1899 (Philippine Revolution)': '1896–1899 (Rebolusyon ning Pilipinas)',
       '1941–1945 (WWII & Aeta Squadron 30)': '1941–1945 (WWII at Aeta Squadron 30)',
       'Feb. 25, 1986 (The Bamban Barricade)': 'Peb. 25, 1986 (Ing Barikada king Bamban)',
