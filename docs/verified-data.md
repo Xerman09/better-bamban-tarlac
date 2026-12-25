@@ -57,6 +57,8 @@
 | 15 | **Virgen de los Remedios (Pacalcal)** | 2,870 | 3,147 | 1,949 | 3 | Urban (statutorily renamed from Pacalcal to *Barangay de los Remedios* via RA 6829) |
 | **Total** | **15 Barangays** | **78,260** | **81,012** | **47,867** | **60** | **0 Discrepancy Verified (Guardrail G8)** |
 
+> *Note on voter-to-population ratios:* In several lahar-affected barangays (such as Malonzo, Banaba, San Pedro, and Bangcu), COMELEC 2025 registered voters exceed PSA 2024 resident counts because families relocated to the Dapdap Resettlement Area after the 1991 Mount Pinatubo eruption are enumerated in their resettlement barangays by PSA while retaining voter registration in their original barangays.
+
 ---
 
 ## 3. Historical Census Series (PSA 1903–2024)
