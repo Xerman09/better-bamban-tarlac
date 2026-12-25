@@ -655,48 +655,48 @@
       "category": "Municipal Gov",
       "address": "MacArthur Highway, Brgy. Anupul, Bamban, Tarlac 2317",
       "phone": "(045) 925-0050 / 0918-590-9115",
-      "lat": 15.2768,
-      "lon": 120.5642
+      "lat": 15.2901,
+      "lon": 120.5701
     },
     {
       "name": "TARELCO II Bamban Sub-Office",
       "category": "Municipal Gov",
       "address": "MacArthur Highway, Brgy. Anupul, Bamban, Tarlac",
       "phone": "(045) 923-1000 / 0917-800-1000",
-      "lat": 15.2782,
-      "lon": 120.5635
+      "lat": 15.2896,
+      "lon": 120.5698
     },
     {
       "name": "MDRRMO Bamban Operations Center",
       "category": "Municipal Gov",
       "address": "Municipal Hall Compound, Brgy. Anupul, Bamban, Tarlac",
       "phone": "0933-819-9485",
-      "lat": 15.2766,
-      "lon": 120.5645
+      "lat": 15.2899,
+      "lon": 120.5704
     },
     {
       "name": "PNP Bamban Municipal Police Station",
       "category": "Municipal Gov",
       "address": "Brgy. Anupul, Bamban, Tarlac",
       "phone": "0921-946-5239 / 0998-598-5479",
-      "lat": 15.2761,
-      "lon": 120.5649
+      "lat": 15.2895,
+      "lon": 120.5703
     },
     {
       "name": "BFP Bamban Fire Station",
       "category": "Municipal Gov",
       "address": "Brgy. Anupul, Bamban, Tarlac",
       "phone": "0943-137-6354",
-      "lat": 15.2771,
-      "lon": 120.564
+      "lat": 15.2903,
+      "lon": 120.57
     },
     {
       "name": "Bamban Rural Health Unit (RHU / MHO)",
       "category": "Health / Clinic",
       "address": "Municipal Civic Complex, Brgy. Anupul, Bamban, Tarlac",
       "phone": "0920-286-8880",
-      "lat": 15.2763,
-      "lon": 120.5638
+      "lat": 15.2898,
+      "lon": 120.5697
     },
     {
       "name": "Bamban Central School (DepEd ID 106312)",
@@ -715,9 +715,9 @@
     {
       "name": "Dapdap High School (DepEd ID 300962)",
       "category": "Schools",
-      "address": "Brgy. San Nicolas (Poblacion), Bamban, Tarlac (3,176 learners)",
-      "lat": 15.2715,
-      "lon": 120.5655
+      "address": "Dapdap Resettlement Area, Brgy. San Nicolas (Poblacion), Bamban, Tarlac (3,176 learners)",
+      "lat": 15.2779,
+      "lon": 120.5213
     },
     {
       "name": "San Nicolas Elementary School (DepEd ID 106323)",
@@ -750,9 +750,9 @@
     {
       "name": "Lourdes Elementary School — Dapdap (DepEd ID 106317)",
       "category": "Schools",
-      "address": "Brgy. Lourdes, Bamban, Tarlac (418 learners)",
-      "lat": 15.2692,
-      "lon": 120.5535
+      "address": "Dapdap Resettlement Area, Brgy. Lourdes, Bamban, Tarlac (418 learners)",
+      "lat": 15.2795,
+      "lon": 120.5261
     },
     {
       "name": "Lourdes Elementary School — Park (DepEd ID 106318)",
@@ -786,8 +786,8 @@
       "name": "Bamban Bridge (Parua / Sacobia–Bamban River Gateway)",
       "category": "Landmarks",
       "address": "MacArthur Highway, Brgy. Banaba, Bamban, Tarlac (Site of 1986 Bamban Barricade)",
-      "lat": 15.2612,
-      "lon": 120.5648
+      "lat": 15.261,
+      "lon": 120.5598
     },
     {
       "name": "Bamban WWII Caves & Tunnels",
@@ -799,110 +799,110 @@
     {
       "name": "Goshen Resort and Hotel",
       "category": "Landmarks",
-      "address": "Brgy. Lourdes, Bamban, Tarlac (LGU Tourism Featured)",
-      "lat": 15.2652,
-      "lon": 120.5418
+      "address": "Sitio Gumain, Brgy. Lourdes, Bamban, Tarlac (LGU Tourism Featured)",
+      "lat": 15.2565,
+      "lon": 120.5378
     },
     {
-      "name": "Barangay Anupul Hall",
+      "name": "Barangay Anupul (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Anupul, Bamban, Tarlac · Pop 21,415 (PSA 2024) · 12,388 voters",
       "lat": 15.279,
       "lon": 120.5625
     },
     {
-      "name": "Barangay Banaba Hall",
+      "name": "Barangay Banaba (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Banaba, Bamban, Tarlac · Pop 1,156 (PSA 2024) · 3,893 voters",
       "lat": 15.263,
       "lon": 120.5645
     },
     {
-      "name": "Barangay Bangcu Hall",
+      "name": "Barangay Bangcu (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Bangcu, Bamban, Tarlac · Pop 895 (PSA 2024) · 1,529 voters",
       "lat": 15.2915,
       "lon": 120.6085
     },
     {
-      "name": "Barangay Culubasa Hall",
+      "name": "Barangay Culubasa (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Culubasa, Bamban, Tarlac · Pop 697 (PSA 2024) · 863 voters",
       "lat": 15.274,
       "lon": 120.594
     },
     {
-      "name": "Barangay Dela Cruz Hall",
+      "name": "Barangay Dela Cruz (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Dela Cruz, Bamban, Tarlac · Pop 2,462 (PSA 2024) · 2,508 voters",
       "lat": 15.2735,
       "lon": 120.5715
     },
     {
-      "name": "Barangay La Paz Hall",
+      "name": "Barangay La Paz (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. La Paz, Bamban, Tarlac · Pop 1,424 (PSA 2024) · 1,719 voters",
       "lat": 15.2925,
       "lon": 120.588
     },
     {
-      "name": "Barangay Lourdes Hall",
+      "name": "Barangay Lourdes (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Lourdes, Bamban, Tarlac · Pop 7,238 (PSA 2024) · 5,332 voters",
       "lat": 15.2685,
       "lon": 120.551
     },
     {
-      "name": "Barangay Malonzo Hall",
+      "name": "Barangay Malonzo (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Malonzo, Bamban, Tarlac · Pop 34 (PSA 2024) · 1,166 voters",
       "lat": 15.2805,
       "lon": 120.614
     },
     {
-      "name": "Barangay San Nicolas (Poblacion) Hall",
+      "name": "Barangay San Nicolas (Poblacion) (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Nicolas (Poblacion), Bamban, Tarlac · Pop 20,142 (PSA 2024) · 6,666 voters",
       "lat": 15.2725,
       "lon": 120.5665
     },
     {
-      "name": "Barangay San Pedro Hall",
+      "name": "Barangay San Pedro (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Pedro, Bamban, Tarlac · Pop 623 (PSA 2024) · 1,604 voters",
       "lat": 15.268,
       "lon": 120.5805
     },
     {
-      "name": "Barangay San Rafael Hall",
+      "name": "Barangay San Rafael (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Rafael, Bamban, Tarlac · Pop 3,115 (PSA 2024) · 1,296 voters",
       "lat": 15.2885,
       "lon": 120.572
     },
     {
-      "name": "Barangay San Roque Hall",
+      "name": "Barangay San Roque (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Roque, Bamban, Tarlac · Pop 12,190 (PSA 2024) · 2,932 voters",
       "lat": 15.2775,
       "lon": 120.5775
     },
     {
-      "name": "Barangay San Vicente Hall",
+      "name": "Barangay San Vicente (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Vicente, Bamban, Tarlac · Pop 4,152 (PSA 2024) · 1,738 voters",
       "lat": 15.252,
       "lon": 120.475
     },
     {
-      "name": "Barangay Santo Niño Hall",
+      "name": "Barangay Santo Niño (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Santo Niño, Bamban, Tarlac · Pop 2,322 (PSA 2024) · 2,284 voters",
       "lat": 15.2845,
       "lon": 120.528
     },
     {
-      "name": "Barangay Virgen de los Remedios (Pacalcal) Hall",
+      "name": "Barangay Virgen de los Remedios (Pacalcal) (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Virgen de los Remedios (Pacalcal), Bamban, Tarlac · Pop 3,147 (PSA 2024) · 1,949 voters",
       "lat": 15.2825,
