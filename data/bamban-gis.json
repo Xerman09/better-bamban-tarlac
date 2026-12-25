@@ -807,8 +807,8 @@
       "name": "Barangay Anupul (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Anupul, Bamban, Tarlac · Pop 21,415 (PSA 2024) · 12,388 voters",
-      "lat": 15.279,
-      "lon": 120.5625
+      "lat": 15.2916,
+      "lon": 120.5623
     },
     {
       "name": "Barangay Banaba (Area Centroid)",
@@ -821,71 +821,71 @@
       "name": "Barangay Bangcu (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Bangcu, Bamban, Tarlac · Pop 895 (PSA 2024) · 1,529 voters",
-      "lat": 15.2915,
-      "lon": 120.6085
+      "lat": 15.2845,
+      "lon": 120.5934
     },
     {
       "name": "Barangay Culubasa (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Culubasa, Bamban, Tarlac · Pop 697 (PSA 2024) · 863 voters",
-      "lat": 15.274,
-      "lon": 120.594
+      "lat": 15.2885,
+      "lon": 120.584
     },
     {
       "name": "Barangay Dela Cruz (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Dela Cruz, Bamban, Tarlac · Pop 2,462 (PSA 2024) · 2,508 voters",
-      "lat": 15.2735,
-      "lon": 120.5715
+      "lat": 15.2825,
+      "lon": 120.5705
     },
     {
       "name": "Barangay La Paz (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. La Paz, Bamban, Tarlac · Pop 1,424 (PSA 2024) · 1,719 voters",
-      "lat": 15.2925,
-      "lon": 120.588
+      "lat": 15.2764,
+      "lon": 120.5702
     },
     {
       "name": "Barangay Lourdes (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Lourdes, Bamban, Tarlac · Pop 7,238 (PSA 2024) · 5,332 voters",
-      "lat": 15.2685,
-      "lon": 120.551
+      "lat": 15.2637,
+      "lon": 120.5582
     },
     {
       "name": "Barangay Malonzo (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Malonzo, Bamban, Tarlac · Pop 34 (PSA 2024) · 1,166 voters",
-      "lat": 15.2805,
-      "lon": 120.614
+      "lat": 15.2678,
+      "lon": 120.6033
     },
     {
       "name": "Barangay San Nicolas (Poblacion) (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Nicolas (Poblacion), Bamban, Tarlac · Pop 20,142 (PSA 2024) · 6,666 voters",
-      "lat": 15.2725,
-      "lon": 120.5665
+      "lat": 15.274,
+      "lon": 120.5656
     },
     {
       "name": "Barangay San Pedro (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Pedro, Bamban, Tarlac · Pop 623 (PSA 2024) · 1,604 voters",
-      "lat": 15.268,
-      "lon": 120.5805
+      "lat": 15.2697,
+      "lon": 120.5795
     },
     {
       "name": "Barangay San Rafael (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Rafael, Bamban, Tarlac · Pop 3,115 (PSA 2024) · 1,296 voters",
-      "lat": 15.2885,
-      "lon": 120.572
+      "lat": 15.3232,
+      "lon": 120.5952
     },
     {
       "name": "Barangay San Roque (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. San Roque, Bamban, Tarlac · Pop 12,190 (PSA 2024) · 2,932 voters",
       "lat": 15.2775,
-      "lon": 120.5775
+      "lon": 120.5679
     },
     {
       "name": "Barangay San Vicente (Area Centroid)",
@@ -898,15 +898,15 @@
       "name": "Barangay Santo Niño (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Santo Niño, Bamban, Tarlac · Pop 2,322 (PSA 2024) · 2,284 voters",
-      "lat": 15.2845,
-      "lon": 120.528
+      "lat": 15.2545,
+      "lon": 120.518
     },
     {
       "name": "Barangay Virgen de los Remedios (Pacalcal) (Area Centroid)",
       "category": "Barangay",
       "address": "Brgy. Virgen de los Remedios (Pacalcal), Bamban, Tarlac · Pop 3,147 (PSA 2024) · 1,949 voters",
-      "lat": 15.2825,
-      "lon": 120.5835
+      "lat": 15.2976,
+      "lon": 120.5869
     }
   ]
 }
