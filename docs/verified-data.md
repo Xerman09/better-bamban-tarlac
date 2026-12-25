@@ -132,7 +132,7 @@
   * **Bamban Municipal Hall & Civic Complex** — MacArthur Highway, **Brgy. Anupul**
   * **Bamban WWII Museum (Bamban Museum of History)** — No. 6, Bamban Museum Compound, Rizal Avenue, **Brgy. Lourdes** (`bambanmuseum.org`)
   * **Grotto of Our Lady of Lourdes of Bamban** — **Brgy. Lourdes**
-  * **Bamban Bridge (Parua / Sacobia–Bamban River Gateway)** — MacArthur Highway (site of the Feb. 25, 1986 *Bamban Barricade*)
+  * **Bamban Bridge (Parua / Sacobia–Bamban River Gateway)** — MacArthur Highway, **Brgy. Lourdes** (site of the Feb. 25, 1986 *Bamban Barricade*)
   * **Bamban WWII Caves & Tunnels** — Bamban Hills, **Brgy. Lourdes**
   * **Goshen Resort and Hotel** — **Brgy. Lourdes** (featured on official LGU Bamban portal May 20, 2025)
 
