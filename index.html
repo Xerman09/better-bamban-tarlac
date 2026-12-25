@@ -983,6 +983,149 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 3.5: Landmarks & Points of Interest (.landmarks-section) -->
+    <section id="landmarks-section" class="section landmarks-section" aria-labelledby="landmarks-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">
+            <i class="bi bi-camera-fill" aria-hidden="true"></i>
+            Civic Heritage &amp; Local Pride
+          </span>
+          <h2 id="landmarks-title" class="section-title">Landmarks &amp; Points of Interest</h2>
+          <p class="section-lead">
+            Explore Bamban&rsquo;s verified heritage churches, WWII historical sites, civic landmarks, and river gateways across Brgy. San Nicolas (Poblacion), Brgy. Anupul, Brgy. Lourdes, and Brgy. Banaba.
+          </p>
+        </div>
+
+        <!-- Featured Split-Layout Heritage Card -->
+        <article class="card featured-landmark">
+          <img
+            src="assets/images/landmarks/santo-nino-parish.jpg"
+            alt="Santo Niño Parish Church along Rizal Avenue in Brgy. San Nicolas (Poblacion), Bamban, Tarlac"
+            width="960"
+            height="640"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="featured-landmark-body">
+            <span class="section-kicker">Featured Heritage Landmark</span>
+            <h3 style="margin: 0.45rem 0 0.5rem; font-size: 1.45rem;">Santo Ni&ntilde;o Parish Church</h3>
+            <p style="color: var(--text-secondary); margin: 0 0 1rem;">
+              Historic Roman Catholic parish of the <strong>Diocese of Tarlac</strong> founded in <strong>1812</strong> along Rizal Avenue in <strong>Brgy. San Nicolas (Poblacion)</strong>, center of Bamban&rsquo;s annual Patronal Feast of the Santo Ni&ntilde;o every last weekend of January.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Santo+Nino+Parish+Church,+Bamban,+Tarlac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> View on Google Maps
+            </a>
+          </div>
+        </article>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-pills" id="landmark-filter-pills" role="group" aria-label="Filter landmarks by category" style="margin-bottom: 1.25rem;">
+          <button type="button" class="filter-pill active" data-landmark-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-landmark-filter="heritage-civic" aria-pressed="false">Heritage &amp; Civic</button>
+          <button type="button" class="filter-pill" data-landmark-filter="faith-culture" aria-pressed="false">Faith &amp; Culture</button>
+          <button type="button" class="filter-pill" data-landmark-filter="gateway-nature" aria-pressed="false">Gateway &amp; Hills</button>
+        </div>
+
+        <div class="grid-3" id="landmarks-grid">
+          <article class="card landmark-card" data-landmark-cat="heritage-civic">
+            <img
+              src="assets/images/landmarks/bamban-municipal-hall.jpg"
+              alt="Bamban Municipal Hall and Civic Complex along MacArthur Highway in Brgy. Anupul, Bamban, Tarlac"
+              width="960"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Heritage &amp; Civic</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Bamban Municipal Hall &amp; Civic Complex</h3>
+              <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0.35rem 0 0;">
+                Seat of municipal governance along MacArthur Highway in <strong>Brgy. Anupul</strong> (ZIP 2317), housing frontline public offices and the Sangguniang Bayan.
+              </p>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="heritage-civic">
+            <img
+              src="assets/images/landmarks/bamban-wwii-museum.jpg"
+              alt="Bamban WWII Museum (Bamban Museum of History) in Brgy. Lourdes, Bamban, Tarlac"
+              width="960"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Heritage &amp; Civic</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Bamban WWII Museum</h3>
+              <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0.35rem 0 0;">
+                <strong>Bamban Museum of History</strong> at Rizal Ave., <strong>Brgy. Lourdes</strong> (bambanmuseum.org), preserving WWII artifacts and the legacy of Aeta Squadron 30.
+              </p>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="faith-culture">
+            <img
+              src="assets/images/landmarks/grotto-our-lady-of-lourdes.jpg"
+              alt="Lourdes foothills and pilgrimage corridor leading to the Grotto of Our Lady of Lourdes in Brgy. Lourdes, Bamban, Tarlac"
+              width="960"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Faith &amp; Culture</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Grotto of Our Lady of Lourdes</h3>
+              <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0.35rem 0 0;">
+                Hilltop pilgrimage site and WWII heritage hills in <strong>Brgy. Lourdes</strong>, near the Bamban WWII Caves and LGU-featured Goshen Resort and Hotel.
+              </p>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="gateway-nature">
+            <img
+              src="assets/images/landmarks/bamban-bridge.jpg"
+              alt="Bamban Bridge spanning the Parua and Sacobia–Bamban River along MacArthur Highway in Bamban, Tarlac"
+              width="960"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Gateway &amp; Hills</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Bamban Bridge (Parua River Gateway)</h3>
+              <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0.35rem 0 0;">
+                Southern gateway bridge over the Sacobia&ndash;Bamban River along MacArthur Highway in <strong>Brgy. Banaba</strong>, historic site of the Feb. 25, 1986 <em>Bamban Barricade</em>.
+              </p>
+            </div>
+          </article>
+
+          <article class="card landmark-card" data-landmark-cat="heritage-civic">
+            <img
+              src="assets/images/landmarks/bamban-poblacion-plaza.jpg"
+              alt="Bamban Poblacion Plaza in Brgy. San Nicolas (Poblacion), Bamban, Tarlac"
+              width="960"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="landmark-card-body">
+              <span class="search-result-cat" style="align-self: flex-start;">Heritage &amp; Civic</span>
+              <h3 style="margin: 0.25rem 0 0; font-size: 1.05rem;">Bamban Poblacion Plaza</h3>
+              <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0.35rem 0 0;">
+                Community civic park and gathering square in <strong>Brgy. San Nicolas (Poblacion)</strong>, venue for Bamban Day (June 6) and town celebrations.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
