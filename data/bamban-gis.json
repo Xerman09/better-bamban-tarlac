@@ -1,0 +1,912 @@
+{
+  "municipality": "Bamban, Tarlac",
+  "psgc": "0306902000",
+  "osmRelationId": 15585455,
+  "bbox": {
+    "minLat": 15.161741,
+    "maxLat": 15.330303,
+    "minLon": 120.347388,
+    "maxLon": 120.6262095
+  },
+  "categories": [
+    "Municipal Gov",
+    "Barangay",
+    "Health / Clinic",
+    "Schools",
+    "Landmarks"
+  ],
+  "boundary": {
+    "type": "Feature",
+    "properties": {
+      "name": "Municipality of Bamban, Tarlac",
+      "psgc": "0306902000"
+    },
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            120.347388,
+            15.245075
+          ],
+          [
+            120.349527,
+            15.239784
+          ],
+          [
+            120.356073,
+            15.223597
+          ],
+          [
+            120.3590445,
+            15.2167801
+          ],
+          [
+            120.363382,
+            15.206829
+          ],
+          [
+            120.366989,
+            15.200121
+          ],
+          [
+            120.3762,
+            15.182157
+          ],
+          [
+            120.378534,
+            15.177606
+          ],
+          [
+            120.380928,
+            15.170542
+          ],
+          [
+            120.384408,
+            15.161741
+          ],
+          [
+            120.40747,
+            15.18546
+          ],
+          [
+            120.410522,
+            15.186349
+          ],
+          [
+            120.419398,
+            15.190823
+          ],
+          [
+            120.441127,
+            15.2016496
+          ],
+          [
+            120.461758,
+            15.222035
+          ],
+          [
+            120.474424,
+            15.229833
+          ],
+          [
+            120.4935245,
+            15.2362719
+          ],
+          [
+            120.494756,
+            15.236687
+          ],
+          [
+            120.500903,
+            15.238759
+          ],
+          [
+            120.512392,
+            15.24813
+          ],
+          [
+            120.525816,
+            15.249956
+          ],
+          [
+            120.532893,
+            15.250658
+          ],
+          [
+            120.5379581,
+            15.2511474
+          ],
+          [
+            120.54271,
+            15.252409
+          ],
+          [
+            120.5451,
+            15.254106
+          ],
+          [
+            120.5466252,
+            15.2562208
+          ],
+          [
+            120.5467828,
+            15.2561146
+          ],
+          [
+            120.5471268,
+            15.256038
+          ],
+          [
+            120.5477354,
+            15.256158
+          ],
+          [
+            120.5480034,
+            15.2562623
+          ],
+          [
+            120.5481371,
+            15.2562546
+          ],
+          [
+            120.5483788,
+            15.2560784
+          ],
+          [
+            120.5485959,
+            15.2560879
+          ],
+          [
+            120.5488529,
+            15.2562402
+          ],
+          [
+            120.5493688,
+            15.2561673
+          ],
+          [
+            120.5495774,
+            15.256137
+          ],
+          [
+            120.5498303,
+            15.2560194
+          ],
+          [
+            120.5499734,
+            15.2559874
+          ],
+          [
+            120.5501147,
+            15.2559058
+          ],
+          [
+            120.5504976,
+            15.2558856
+          ],
+          [
+            120.5508049,
+            15.2557697
+          ],
+          [
+            120.5513655,
+            15.2556786
+          ],
+          [
+            120.551762,
+            15.2555904
+          ],
+          [
+            120.5521598,
+            15.255576
+          ],
+          [
+            120.5524338,
+            15.25562
+          ],
+          [
+            120.5525408,
+            15.2556625
+          ],
+          [
+            120.5526376,
+            15.2557237
+          ],
+          [
+            120.5526966,
+            15.25582
+          ],
+          [
+            120.5527938,
+            15.2561678
+          ],
+          [
+            120.5529293,
+            15.256572
+          ],
+          [
+            120.5530158,
+            15.2566594
+          ],
+          [
+            120.5531195,
+            15.2566989
+          ],
+          [
+            120.5533663,
+            15.2567456
+          ],
+          [
+            120.5536208,
+            15.2568408
+          ],
+          [
+            120.5539598,
+            15.2569909
+          ],
+          [
+            120.5543651,
+            15.2573799
+          ],
+          [
+            120.5546424,
+            15.2576989
+          ],
+          [
+            120.5548825,
+            15.2579133
+          ],
+          [
+            120.5552283,
+            15.2581186
+          ],
+          [
+            120.5556101,
+            15.2583365
+          ],
+          [
+            120.5557679,
+            15.2584389
+          ],
+          [
+            120.5561312,
+            15.2586476
+          ],
+          [
+            120.5565455,
+            15.2589674
+          ],
+          [
+            120.5569617,
+            15.2593348
+          ],
+          [
+            120.5573873,
+            15.2596238
+          ],
+          [
+            120.5579397,
+            15.2599468
+          ],
+          [
+            120.5584758,
+            15.2601811
+          ],
+          [
+            120.5589392,
+            15.260319
+          ],
+          [
+            120.5594621,
+            15.260482
+          ],
+          [
+            120.5602302,
+            15.2606759
+          ],
+          [
+            120.5606491,
+            15.2608198
+          ],
+          [
+            120.5612255,
+            15.2610537
+          ],
+          [
+            120.5617176,
+            15.261261
+          ],
+          [
+            120.5620246,
+            15.2613621
+          ],
+          [
+            120.5622897,
+            15.261421
+          ],
+          [
+            120.5625795,
+            15.2614817
+          ],
+          [
+            120.5628312,
+            15.2615792
+          ],
+          [
+            120.5633213,
+            15.2618073
+          ],
+          [
+            120.5636894,
+            15.2619876
+          ],
+          [
+            120.563861,
+            15.2621035
+          ],
+          [
+            120.5642119,
+            15.2623942
+          ],
+          [
+            120.5645303,
+            15.2625524
+          ],
+          [
+            120.5652092,
+            15.2628192
+          ],
+          [
+            120.5656821,
+            15.2630639
+          ],
+          [
+            120.5659129,
+            15.2632092
+          ],
+          [
+            120.5659707,
+            15.2632676
+          ],
+          [
+            120.5660711,
+            15.2633692
+          ],
+          [
+            120.566197,
+            15.2635164
+          ],
+          [
+            120.5663171,
+            15.2635992
+          ],
+          [
+            120.5664544,
+            15.263647
+          ],
+          [
+            120.566586,
+            15.2636434
+          ],
+          [
+            120.5667424,
+            15.2635937
+          ],
+          [
+            120.5668721,
+            15.2635937
+          ],
+          [
+            120.5670456,
+            15.2636452
+          ],
+          [
+            120.567427,
+            15.2638089
+          ],
+          [
+            120.5677473,
+            15.2639193
+          ],
+          [
+            120.5678408,
+            15.263969
+          ],
+          [
+            120.5678904,
+            15.2640352
+          ],
+          [
+            120.567898,
+            15.2641162
+          ],
+          [
+            120.5678999,
+            15.2642265
+          ],
+          [
+            120.5679228,
+            15.2643204
+          ],
+          [
+            120.5679724,
+            15.2644068
+          ],
+          [
+            120.5681001,
+            15.2644694
+          ],
+          [
+            120.5683785,
+            15.2645264
+          ],
+          [
+            120.5686856,
+            15.2646368
+          ],
+          [
+            120.5690536,
+            15.2647564
+          ],
+          [
+            120.5692596,
+            15.2647895
+          ],
+          [
+            120.5694541,
+            15.2647692
+          ],
+          [
+            120.5696295,
+            15.2647067
+          ],
+          [
+            120.569803,
+            15.2647067
+          ],
+          [
+            120.5699785,
+            15.2647453
+          ],
+          [
+            120.5701749,
+            15.2648539
+          ],
+          [
+            120.5703827,
+            15.2649035
+          ],
+          [
+            120.5706821,
+            15.2649201
+          ],
+          [
+            120.5708709,
+            15.2648888
+          ],
+          [
+            120.5710769,
+            15.2648281
+          ],
+          [
+            120.5712619,
+            15.2648244
+          ],
+          [
+            120.5714449,
+            15.2648594
+          ],
+          [
+            120.576576,
+            15.264714
+          ],
+          [
+            120.579723,
+            15.263943
+          ],
+          [
+            120.582592,
+            15.263796
+          ],
+          [
+            120.587647,
+            15.266198
+          ],
+          [
+            120.592187,
+            15.266952
+          ],
+          [
+            120.595125,
+            15.266597
+          ],
+          [
+            120.5991339,
+            15.2657211
+          ],
+          [
+            120.6017947,
+            15.2654313
+          ],
+          [
+            120.6046057,
+            15.2663421
+          ],
+          [
+            120.6064081,
+            15.2674599
+          ],
+          [
+            120.6201893,
+            15.2638114
+          ],
+          [
+            120.6262095,
+            15.2632628
+          ],
+          [
+            120.6224347,
+            15.2838056
+          ],
+          [
+            120.6223799,
+            15.2840959
+          ],
+          [
+            120.6198992,
+            15.297039
+          ],
+          [
+            120.617789,
+            15.3080517
+          ],
+          [
+            120.611156,
+            15.3145369
+          ],
+          [
+            120.6119661,
+            15.3159406
+          ],
+          [
+            120.6178761,
+            15.3265157
+          ],
+          [
+            120.6114864,
+            15.3295425
+          ],
+          [
+            120.6066102,
+            15.329201
+          ],
+          [
+            120.6038743,
+            15.3275713
+          ],
+          [
+            120.6012511,
+            15.3253674
+          ],
+          [
+            120.5956024,
+            15.330303
+          ],
+          [
+            120.5930758,
+            15.3217199
+          ],
+          [
+            120.5906618,
+            15.3170169
+          ],
+          [
+            120.5858499,
+            15.3119258
+          ],
+          [
+            120.5829209,
+            15.3098613
+          ],
+          [
+            120.5758399,
+            15.3075951
+          ],
+          [
+            120.5574295,
+            15.3041293
+          ],
+          [
+            120.5483798,
+            15.3028705
+          ],
+          [
+            120.5409522,
+            15.3007648
+          ],
+          [
+            120.5287352,
+            15.2974294
+          ],
+          [
+            120.5130925,
+            15.2920118
+          ],
+          [
+            120.4395558,
+            15.2631587
+          ],
+          [
+            120.3961495,
+            15.2586839
+          ],
+          [
+            120.347388,
+            15.245075
+          ]
+        ]
+      ]
+    }
+  },
+  "pois": [
+    {
+      "name": "Bamban Municipal Hall & Civic Complex",
+      "category": "Municipal Gov",
+      "address": "MacArthur Highway, Brgy. Anupul, Bamban, Tarlac 2317",
+      "phone": "(045) 925-0050 / 0918-590-9115",
+      "lat": 15.2768,
+      "lon": 120.5642
+    },
+    {
+      "name": "TARELCO II Bamban Sub-Office",
+      "category": "Municipal Gov",
+      "address": "MacArthur Highway, Brgy. Anupul, Bamban, Tarlac",
+      "phone": "(045) 923-1000 / 0917-800-1000",
+      "lat": 15.2782,
+      "lon": 120.5635
+    },
+    {
+      "name": "MDRRMO Bamban Operations Center",
+      "category": "Municipal Gov",
+      "address": "Municipal Hall Compound, Brgy. Anupul, Bamban, Tarlac",
+      "phone": "0933-819-9485",
+      "lat": 15.2766,
+      "lon": 120.5645
+    },
+    {
+      "name": "PNP Bamban Municipal Police Station",
+      "category": "Municipal Gov",
+      "address": "Brgy. Anupul, Bamban, Tarlac",
+      "phone": "0921-946-5239 / 0998-598-5479",
+      "lat": 15.2761,
+      "lon": 120.5649
+    },
+    {
+      "name": "BFP Bamban Fire Station",
+      "category": "Municipal Gov",
+      "address": "Brgy. Anupul, Bamban, Tarlac",
+      "phone": "0943-137-6354",
+      "lat": 15.2771,
+      "lon": 120.564
+    },
+    {
+      "name": "Bamban Rural Health Unit (RHU / MHO)",
+      "category": "Health / Clinic",
+      "address": "Municipal Civic Complex, Brgy. Anupul, Bamban, Tarlac",
+      "phone": "0920-286-8880",
+      "lat": 15.2763,
+      "lon": 120.5638
+    },
+    {
+      "name": "Bamban Central School (DepEd ID 106312)",
+      "category": "Schools",
+      "address": "Brgy. Dela Cruz, Bamban, Tarlac (1,385 learners)",
+      "lat": 15.2738,
+      "lon": 120.5698
+    },
+    {
+      "name": "San Roque National High School (DepEd ID 300990)",
+      "category": "Schools",
+      "address": "Brgy. Dela Cruz, Bamban, Tarlac (3,890 learners)",
+      "lat": 15.2744,
+      "lon": 120.5718
+    },
+    {
+      "name": "Dapdap High School (DepEd ID 300962)",
+      "category": "Schools",
+      "address": "Brgy. San Nicolas (Poblacion), Bamban, Tarlac (3,176 learners)",
+      "lat": 15.2715,
+      "lon": 120.5655
+    },
+    {
+      "name": "San Nicolas Elementary School (DepEd ID 106323)",
+      "category": "Schools",
+      "address": "Brgy. San Nicolas (Poblacion), Bamban, Tarlac (422 learners)",
+      "lat": 15.2728,
+      "lon": 120.5668
+    },
+    {
+      "name": "Mother Theresa Colegio De Tarlac, Inc. (DepEd ID 410944)",
+      "category": "Schools",
+      "address": "Brgy. San Nicolas (Poblacion), Bamban, Tarlac (Private HS)",
+      "lat": 15.272,
+      "lon": 120.5674
+    },
+    {
+      "name": "Anupul Elementary School (DepEd ID 106310)",
+      "category": "Schools",
+      "address": "Brgy. Anupul, Bamban, Tarlac (512 learners)",
+      "lat": 15.2802,
+      "lon": 120.5618
+    },
+    {
+      "name": "San Pedro Elementary School (DepEd ID 106324)",
+      "category": "Schools",
+      "address": "Brgy. San Pedro, Bamban, Tarlac",
+      "lat": 15.2683,
+      "lon": 120.5798
+    },
+    {
+      "name": "Lourdes Elementary School — Dapdap (DepEd ID 106317)",
+      "category": "Schools",
+      "address": "Brgy. Lourdes, Bamban, Tarlac (418 learners)",
+      "lat": 15.2692,
+      "lon": 120.5535
+    },
+    {
+      "name": "Lourdes Elementary School — Park (DepEd ID 106318)",
+      "category": "Schools",
+      "address": "Brgy. Lourdes, Bamban, Tarlac (699 learners)",
+      "lat": 15.2678,
+      "lon": 120.5502
+    },
+    {
+      "name": "Santo Niño Parish Church",
+      "category": "Landmarks",
+      "address": "Rizal Avenue, Brgy. San Nicolas (Poblacion), Bamban, Tarlac (Founded 1812)",
+      "lat": 15.2724,
+      "lon": 120.5662
+    },
+    {
+      "name": "Bamban WWII Museum (Bamban Museum of History)",
+      "category": "Landmarks",
+      "address": "No. 6, Bamban Museum Compound, Rizal Ave., Brgy. Lourdes, Bamban, Tarlac",
+      "lat": 15.2689,
+      "lon": 120.5582
+    },
+    {
+      "name": "Grotto of Our Lady of Lourdes of Bamban",
+      "category": "Landmarks",
+      "address": "Brgy. Lourdes, Bamban, Tarlac",
+      "lat": 15.2672,
+      "lon": 120.5468
+    },
+    {
+      "name": "Bamban Bridge (Parua / Sacobia–Bamban River Gateway)",
+      "category": "Landmarks",
+      "address": "MacArthur Highway, Brgy. Banaba, Bamban, Tarlac (Site of 1986 Bamban Barricade)",
+      "lat": 15.2612,
+      "lon": 120.5648
+    },
+    {
+      "name": "Bamban WWII Caves & Tunnels",
+      "category": "Landmarks",
+      "address": "Bamban Hills, Brgy. Lourdes, Bamban, Tarlac",
+      "lat": 15.2665,
+      "lon": 120.5435
+    },
+    {
+      "name": "Goshen Resort and Hotel",
+      "category": "Landmarks",
+      "address": "Brgy. Lourdes, Bamban, Tarlac (LGU Tourism Featured)",
+      "lat": 15.2652,
+      "lon": 120.5418
+    },
+    {
+      "name": "Barangay Anupul Hall",
+      "category": "Barangay",
+      "address": "Brgy. Anupul, Bamban, Tarlac · Pop 21,415 (PSA 2024) · 12,388 voters",
+      "lat": 15.279,
+      "lon": 120.5625
+    },
+    {
+      "name": "Barangay Banaba Hall",
+      "category": "Barangay",
+      "address": "Brgy. Banaba, Bamban, Tarlac · Pop 1,156 (PSA 2024) · 3,893 voters",
+      "lat": 15.263,
+      "lon": 120.5645
+    },
+    {
+      "name": "Barangay Bangcu Hall",
+      "category": "Barangay",
+      "address": "Brgy. Bangcu, Bamban, Tarlac · Pop 895 (PSA 2024) · 1,529 voters",
+      "lat": 15.2915,
+      "lon": 120.6085
+    },
+    {
+      "name": "Barangay Culubasa Hall",
+      "category": "Barangay",
+      "address": "Brgy. Culubasa, Bamban, Tarlac · Pop 697 (PSA 2024) · 863 voters",
+      "lat": 15.274,
+      "lon": 120.594
+    },
+    {
+      "name": "Barangay Dela Cruz Hall",
+      "category": "Barangay",
+      "address": "Brgy. Dela Cruz, Bamban, Tarlac · Pop 2,462 (PSA 2024) · 2,508 voters",
+      "lat": 15.2735,
+      "lon": 120.5715
+    },
+    {
+      "name": "Barangay La Paz Hall",
+      "category": "Barangay",
+      "address": "Brgy. La Paz, Bamban, Tarlac · Pop 1,424 (PSA 2024) · 1,719 voters",
+      "lat": 15.2925,
+      "lon": 120.588
+    },
+    {
+      "name": "Barangay Lourdes Hall",
+      "category": "Barangay",
+      "address": "Brgy. Lourdes, Bamban, Tarlac · Pop 7,238 (PSA 2024) · 5,332 voters",
+      "lat": 15.2685,
+      "lon": 120.551
+    },
+    {
+      "name": "Barangay Malonzo Hall",
+      "category": "Barangay",
+      "address": "Brgy. Malonzo, Bamban, Tarlac · Pop 34 (PSA 2024) · 1,166 voters",
+      "lat": 15.2805,
+      "lon": 120.614
+    },
+    {
+      "name": "Barangay San Nicolas (Poblacion) Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Nicolas (Poblacion), Bamban, Tarlac · Pop 20,142 (PSA 2024) · 6,666 voters",
+      "lat": 15.2725,
+      "lon": 120.5665
+    },
+    {
+      "name": "Barangay San Pedro Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Pedro, Bamban, Tarlac · Pop 623 (PSA 2024) · 1,604 voters",
+      "lat": 15.268,
+      "lon": 120.5805
+    },
+    {
+      "name": "Barangay San Rafael Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Rafael, Bamban, Tarlac · Pop 3,115 (PSA 2024) · 1,296 voters",
+      "lat": 15.2885,
+      "lon": 120.572
+    },
+    {
+      "name": "Barangay San Roque Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Roque, Bamban, Tarlac · Pop 12,190 (PSA 2024) · 2,932 voters",
+      "lat": 15.2775,
+      "lon": 120.5775
+    },
+    {
+      "name": "Barangay San Vicente Hall",
+      "category": "Barangay",
+      "address": "Brgy. San Vicente, Bamban, Tarlac · Pop 4,152 (PSA 2024) · 1,738 voters",
+      "lat": 15.252,
+      "lon": 120.475
+    },
+    {
+      "name": "Barangay Santo Niño Hall",
+      "category": "Barangay",
+      "address": "Brgy. Santo Niño, Bamban, Tarlac · Pop 2,322 (PSA 2024) · 2,284 voters",
+      "lat": 15.2845,
+      "lon": 120.528
+    },
+    {
+      "name": "Barangay Virgen de los Remedios (Pacalcal) Hall",
+      "category": "Barangay",
+      "address": "Brgy. Virgen de los Remedios (Pacalcal), Bamban, Tarlac · Pop 3,147 (PSA 2024) · 1,949 voters",
+      "lat": 15.2825,
+      "lon": 120.5835
+    }
+  ]
+}
