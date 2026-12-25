@@ -75,7 +75,7 @@
     { title: 'PNP Bamban Police Station', meta: '0921-946-5239 / 0998-598-5479 · 24/7 Police Assistance', category: 'Hotline', href: '#emergency-hotlines-directory' },
     { title: 'BFP Bamban Fire Station', meta: '0943-137-6354 · Fire Suppression & Rescue', category: 'Hotline', href: '#emergency-hotlines-directory' },
     { title: 'MDRRMO Bamban & Tarlac PDRRMO', meta: 'MDRRMO 0933-819-9485 · Tarlac PDRRMO 0908-887-2339', category: 'Hotline', href: '#emergency-hotlines-directory' },
-    { title: 'Balibago Waterworks System (Bamban Branch)', meta: '0933-522-3246 / 0925-441-1629 / 0917-655-4109 · Water utility service', category: 'Hotline', href: '#emergency-hotlines-directory' },
+    { title: 'Balibago Waterworks System (Bamban Branch)', meta: '0933-522-3246 / 0925-441-1629 · MR3H–Bamban: 0917-655-4109 · Water utility service', category: 'Hotline', href: '#emergency-hotlines-directory' },
     { title: 'TARELCO II Electric Cooperative', meta: '(045) 923-1000 / 0917-800-1000 / 0919-056-1000 · Bamban Sub-Office, Brgy. Anupul', category: 'Hotline', href: '#emergency-hotlines-directory' },
     { title: 'Bamban RHU & Tarlac Provincial Hospital', meta: 'RHU 0920-286-8880 · Tarlac Provincial Hospital (045) 491-8970', category: 'Hotline', href: '#emergency-hotlines-directory' },
   ];

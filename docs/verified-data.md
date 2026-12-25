@@ -153,7 +153,7 @@
 | **Bamban Public Market** | `0928-856-5153` | `elgu-bamban-tarlac-news.e.gov.ph/contactus` |
 | **MENRO** | `0928-416-1795` | `elgu-bamban-tarlac-news.e.gov.ph/contactus` |
 | **Electric Cooperative (TARELCO II)** | `(045) 923-1000` · `0917-800-1000` · `0919-056-1000` | `tarelco2.com` (24/7 Call Center; Bamban Sub-Office: MacArthur Hwy, Brgy. Anupul) |
-| **Water Utility (Balibago Waterworks System, Inc. — Bamban Branch)** | `0933-522-3246` · `0925-441-1629` · `0917-655-4109` | `balibagowaterworks.com` *(No standalone LWUA water district in Bamban; municipal water is served by BWSI Bamban Branch)* |
+| **Water Utility (Balibago Waterworks System, Inc. — Bamban Branch)** | `0933-522-3246` · `0925-441-1629` · `0917-655-4109` *(MR3H–Bamban Branch)* | `balibagowaterworks.com` *(No standalone LWUA water district in Bamban; municipal water is served by BWSI Bamban Branch & MR3H–Bamban)* |
 | **Tarlac PDRRMO (Provincial Backup)** | `0908-887-2339` · `0917-806-9276` | Provincial Government of Tarlac |
 | **Tarlac Provincial Hospital (Backup)** | `(045) 491-8970` | Provincial Health Network |
 
