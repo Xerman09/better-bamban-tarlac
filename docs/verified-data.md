@@ -163,3 +163,15 @@ Exclude identically named barangays and similarly named municipalities from all 
 * **Municipality of Bambang, Nueva Vizcaya** (Region II, ZIP `3702`, area code `(078)`)
 * **Brgy. Bamban, Infanta, Pangasinan** (Region I)
 * **Template Leftovers:** Rosales, Villasis, Santo Tomas, San Manuel, Solano, Anao, NUVELCO, PANELCO, TARELCO I (`tarelco 1`), and leftover officials/phone numbers.
+
+---
+
+## 10. Pre-Launch QA Verification Record (Phase 4.8)
+
+* **PR Quality Gate (`node scripts/verify-pr-gate.js`):** PASSED (`0` errors)
+* **Single-Domain Consistency (`betterbamban.org`):** PASSED (`0` mismatches)
+* **Leftover Template & Collision Audit (G6):** PASSED (`0` unintended matches)
+* **Cross-File 15-Barangay Math Check (G8):** `15` barangays · `pop2020 = 78,260` · `pop2024 = 81,012` · `voters2025 = 47,867` (`0` discrepancy)
+* **GIS POI Bounding-Box Check (`data/bamban-gis.json`, G3):** `36` verified POIs · `0` out-of-bounds inside OSM bbox `[15.1617410, 15.3303030, 120.3473880, 120.6262095]`
+* **Orphaned Image Asset Audit (G5):** `0` orphaned assets across `assets/images/`
+
