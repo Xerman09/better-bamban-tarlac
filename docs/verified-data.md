@@ -98,7 +98,7 @@
 
 ## 6. Verified DPWH Tarlac 2nd DEO & Flood Control Contracts Naming Bamban (Guardrail G1)
 
-*Implementing Office:* **DPWH Tarlac 2nd District Engineering Office (DEO)** (Brgy. San Francisco, Concepcion, Tarlac; Tel. `(045) 934-5393`) & DPWH Flood Control Office.
+*Implementing Office:* **DPWH Tarlac 2nd District Engineering Office (DEO)** (Brgy. San Francisco, Concepcion, Tarlac; Tel. `(045) 934-5393`) & **DPWH UPMO – Flood Control Management Cluster (UPMO-FCMC)**.
 
 | Contract ID | Official Contract Title (Explicitly Naming Bamban) | Verified Location | Status / Award Details |
 | :--- | :--- | :--- | :--- |

@@ -17,11 +17,11 @@
       title: 'Construction of By-pass and Diversion Roads along Bamban–Mabalacat Alternate Road, Phase 1, Bamban, Tarlac',
       office: 'DPWH Tarlac 2nd District Engineering Office',
       category: 'Bypass / Diversion Road',
-      coords: [15.2595, 120.5640],
+      coords: [15.2655, 120.5665],
       route: [
         [15.2685, 120.5675],
-        [15.2595, 120.5640],
-        [15.2490, 120.5615],
+        [15.2655, 120.5665],
+        [15.2610, 120.5645],
       ],
       notes: 'Awarded July 16, 2026 · Contractor: Orani Construction & Supply Corp. · Contract Cost: ₱91,807,432.22 · Duration: 168 CD. Source: dpwh.gov.ph.',
     },
@@ -62,7 +62,7 @@
     {
       id: '23Z00013',
       title: 'Construction of Slope Protection along Sacobia–Bamban River, Barangay San Pedro, Bamban, Tarlac',
-      office: 'DPWH Flood Control Office',
+      office: 'DPWH UPMO – Flood Control Management Cluster (UPMO-FCMC)',
       category: 'Flood Control / Slope Protection',
       coords: [15.2680, 120.5785],
       route: [
@@ -75,13 +75,13 @@
     {
       id: '23Z00015',
       title: 'Flood Control Works – Diking Sacobia–Bamban River, Bamban, Tarlac',
-      office: 'DPWH Flood Control Office',
+      office: 'DPWH UPMO – Flood Control Management Cluster (UPMO-FCMC)',
       category: 'Flood Control / River Diking',
-      coords: [15.2635, 120.5690],
+      coords: [15.2655, 120.5700],
       route: [
-        [15.2615, 120.5610],
-        [15.2635, 120.5690],
-        [15.2660, 120.5765],
+        [15.2635, 120.5635],
+        [15.2655, 120.5700],
+        [15.2665, 120.5765],
       ],
       notes: 'Sacobia–Bamban River Corridor, Bamban, Tarlac · Notice to Proceed issued Sept. 27, 2023. Source: dpwh.gov.ph.',
     },
