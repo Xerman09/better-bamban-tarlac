@@ -557,6 +557,169 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 2.5: Transparency Dashboard -->
+    <section id="transparency-dashboard" class="section section--alt transparency-dashboard-section" aria-labelledby="transparency-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">
+            <i class="bi bi-bar-chart-steps" aria-hidden="true"></i>
+            Open Fiscal &amp; Infrastructure Data
+          </span>
+          <h2 id="transparency-title" class="section-title">Public Transparency Dashboard</h2>
+          <p class="section-lead">
+            Verified CY 2024 COA/BLGF fiscal accounts, PhilGEPS procurement disclosures, DPWH Tarlac 2nd DEO verified contracts, and COA Annual Audit Reports for Bamban, Tarlac.
+          </p>
+        </div>
+
+        <!-- COA / BLGF CY 2024 KPI Strip -->
+        <div class="kpi-strip" role="list" aria-label="COA and BLGF CY 2024 Fiscal Summary">
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">CY 2024 Revenue</span>
+            <strong class="stat-value tabular-nums">₱355.69M</strong>
+            <span class="stat-source">COA CY 2024 AAR (₱355,691,548.39)</span>
+          </article>
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">CY 2024 Expenditure</span>
+            <strong class="stat-value tabular-nums">₱304.02M</strong>
+            <span class="stat-source">COA CY 2024 AAR (₱304,016,688.48)</span>
+          </article>
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">Total Assets</span>
+            <strong class="stat-value tabular-nums">₱837.07M</strong>
+            <span class="stat-source">COA CY 2024 AAR (₱837,070,713.98)</span>
+          </article>
+          <article class="stat-card" role="listitem">
+            <span class="stat-label">Total Liabilities</span>
+            <strong class="stat-value tabular-nums">₱162.55M</strong>
+            <span class="stat-source">COA CY 2024 AAR (₱162,550,688.32)</span>
+          </article>
+        </div>
+
+        <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0 0 1.25rem;">
+          <strong>Tracked Entities:</strong> Municipality of Bamban (LGU) &middot; Balibago Waterworks System (Bamban Branch) &middot; 15 Component Barangays &nbsp;|&nbsp;
+          <strong>2024 Good Financial Housekeeping Passer</strong> &nbsp;|&nbsp;
+          <strong>Poverty Incidence (PSA 2023):</strong> 13.58%
+        </p>
+
+        <div class="tab-bar" role="tablist" aria-label="Transparency categories">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-trans-tab="budget">
+            <i class="bi bi-pie-chart-fill" aria-hidden="true"></i> COA / BLGF Fiscal Summary
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="procurement">
+            <i class="bi bi-file-earmark-check-fill" aria-hidden="true"></i> PhilGEPS &amp; Procurement
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="dpwh">
+            <i class="bi bi-signpost-split-fill" aria-hidden="true"></i> DPWH 2nd DEO Map
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="coa">
+            <i class="bi bi-journal-check" aria-hidden="true"></i> COA Audit Reports
+          </button>
+        </div>
+
+        <!-- Tab 1: Budget -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="budget">
+          <h3 style="margin-top: 0;">COA CY 2024 Audited Financial Position &amp; DOF / BLGF Classification</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            Under <strong>RA 11964 and DOF Department Order No. 074-2024</strong> (issued November 5, 2024; effective January 1, 2025), the Municipality of Bamban, Tarlac was reclassified from 2nd Class to <strong>1st Municipal Income Class</strong>. Bamban is a confirmed <strong>2024 DILG Good Financial Housekeeping</strong> passer.
+          </p>
+          <div class="grid-2">
+            <div>
+              <ul style="margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; font-size: 0.92rem;">
+                <li><strong>CY 2024 Total Revenue (COA AAR):</strong> ₱355,691,548.39</li>
+                <li><strong>CY 2023 Total Revenue (COA AAR):</strong> ₱328,454,578.42</li>
+                <li><strong>CY 2024 Total Expenditure (COA AAR):</strong> ₱304,016,688.48</li>
+              </ul>
+            </div>
+            <div>
+              <ul style="margin: 0; padding-left: 1.2rem; display: grid; gap: 0.45rem; font-size: 0.92rem;">
+                <li><strong>CY 2024 Total Assets (COA AAR):</strong> ₱837,070,713.98</li>
+                <li><strong>CY 2024 Total Liabilities (COA AAR):</strong> ₱162,550,688.32</li>
+                <li><strong>PSA Poverty Incidence (2023):</strong> 13.58%</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: PhilGEPS & Procurement -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="procurement" hidden>
+          <h3 style="margin-top: 0;">PhilGEPS Bids, LGU Disclosures &amp; eLGU Portal</h3>
+          <p style="color: var(--text-secondary);">
+            Verify public biddings, contract awards, announcements, and municipal issuances directly from official national and LGU Bamban repositories:
+          </p>
+          <div class="grid-3">
+            <article class="card" style="background: var(--bg-page);">
+              <h4 style="margin: 0 0 0.4rem;">PhilGEPS Opportunities</h4>
+              <p style="font-size: 0.86rem; color: var(--text-secondary);">Search active bids and contract awards for the Municipality of Bamban, Tarlac.</p>
+              <a href="https://notices.philgeps.gov.ph" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 0.5rem;">
+                Open PhilGEPS <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </article>
+            <article class="card" style="background: var(--bg-page);">
+              <h4 style="margin: 0 0 0.4rem;">Official LGU News &amp; Notices</h4>
+              <p style="font-size: 0.86rem; color: var(--text-secondary);">Official municipal announcements, public advisories, and civic updates from LGU Bamban.</p>
+              <a href="https://elgu-bamban-tarlac-news.e.gov.ph/home" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 0.5rem;">
+                Open LGU Portal <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </article>
+            <article class="card" style="background: var(--bg-page);">
+              <h4 style="margin: 0 0 0.4rem;">DICT eLGU Online Services</h4>
+              <p style="font-size: 0.86rem; color: var(--text-secondary);">Online business permitting (BPLS), civil registry requests, and CTC/cedula transactions.</p>
+              <a href="https://elgu-bamban-tarlac.e.gov.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 0.5rem;">
+                Open eLGU Portal <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: DPWH 2nd DEO Map -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="dpwh" hidden>
+          <h3 style="margin-top: 0;">DPWH Tarlac 2nd DEO &amp; Flood Control — Verified Bamban Infrastructure Explorer</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            Select a verified DPWH contract explicitly naming Bamban, Tarlac (Implementing Office: DPWH Tarlac 2nd DEO, Brgy. San Francisco, Concepcion, Tarlac &middot; Tel. (045) 934-5393).
+          </p>
+          <div class="two-pane-map">
+            <div id="dpwh-project-list" class="project-list" aria-label="Verified DPWH contracts in Bamban, Tarlac"></div>
+            <div id="dpwh-leaflet-map" class="map-canvas" aria-label="DPWH Tarlac 2nd DEO Leaflet Map"></div>
+          </div>
+        </div>
+
+        <!-- Tab 4: COA Audit Reports -->
+        <div class="card tab-panel" role="tabpanel" data-trans-panel="coa" hidden>
+          <h3 style="margin-top: 0;">Commission on Audit (COA) Annual Audit Reports</h3>
+          <p style="color: var(--text-secondary);">
+            Path: <strong>COA Portal &rarr; Region III (Central Luzon) &rarr; Tarlac &rarr; Municipalities &rarr; Bamban</strong>.
+          </p>
+          <div style="margin: 0.75rem 0 1rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.82rem; font-weight: 600; margin-bottom: 0.35rem;">
+              <span>Verified COA AAR Public Coverage (CY 2023 &ndash; CY 2024)</span>
+              <span class="tabular-nums">100% Linked</span>
+            </div>
+            <div style="height: 8px; background: var(--border-subtle); border-radius: 999px; overflow: hidden;">
+              <div style="width: 100%; height: 100%; background: var(--brand-navy);"></div>
+            </div>
+          </div>
+          <details open style="border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 0.9rem 1rem; margin-bottom: 0.75rem;">
+            <summary style="font-weight: 700; cursor: pointer;">Municipality of Bamban &mdash; Annual Audit Reports (AAR)</summary>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0.5rem 0 0.75rem;">
+              Access official COA audit opinions, audited financial statements (CY 2024 Assets ₱837.07M, Revenue ₱355.69M), and compliance observations directly from the Commission on Audit repository.
+            </p>
+            <a href="https://www.coa.gov.ph/reports/annual-audit-reports/aar-local-government-units/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Open COA LGU Audit Reports <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </details>
+          <details style="border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 0.9rem 1rem;">
+            <summary style="font-weight: 700; cursor: pointer;">BLGF LGU Fiscal Data &amp; eSRE Statements</summary>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0.5rem 0 0.75rem;">
+              Download official Statement of Receipts and Expenditures (SRE) and DOF Department Order No. 074-2024 income classification records.
+            </p>
+            <a href="https://blgf.gov.ph/lgu-fiscal-data/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Open BLGF Fiscal Data <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
