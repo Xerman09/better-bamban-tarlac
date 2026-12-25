@@ -58,7 +58,7 @@
     { title: 'MDRRMO Bamban Disaster Readiness', meta: 'Engr. Reymart B. Macapagal · 0933-819-9485 · 24/7 Emergency Response', category: 'Service', href: '#municipal-services-gateway' },
 
     // Transparency & Infrastructure
-    { title: 'COA / BLGF CY 2024 Fiscal Transparency', meta: 'Revenue ₱355.69M · Expenditure ₱304.02M · 1st Class Municipality', category: 'Transparency', href: '#transparency-dashboard' },
+    { title: 'COA / BLGF CY 2024 Fiscal Transparency', meta: 'Revenue ₱355.69M · Expenses ₱294.43M · 1st Class Municipality', category: 'Transparency', href: '#transparency-dashboard' },
     { title: 'DPWH Tarlac 2nd DEO Contracts Map', meta: '26CK0023, 26CK0068, 26CK0035, 27CK0016, 23Z00013, 23Z00015 (Bamban)', category: 'Transparency', href: '#transparency-dashboard' },
     { title: 'COA Annual Audit Reports & PhilGEPS', meta: 'Official coa.gov.ph & notices.philgeps.gov.ph records for Bamban, Tarlac', category: 'Transparency', href: '#transparency-dashboard' },
 

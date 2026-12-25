@@ -26,7 +26,7 @@
 | **Land Area** | **251.98 km²** (`97.29 sq mi`; `8.27%` of Tarlac Province) | PSA / NAMRIA |
 | **Population Density** | **321.5 / km²** (PSA 2024) · **310.6 / km²** (PSA 2020) | Computed (`Pop ÷ Area`) |
 | **Income Classification (G2)** | **1st Municipal Income Class** (reclassified from 2nd Class under RA 11964 / DOF DO 074-2024 — **issued November 5, 2024; effective January 1, 2025**) | DOF DO 074-2024 / BLGF |
-| **COA / BLGF CY 2024 Fiscal Data** | Revenue: **₱355,691,548.39** (`₱355.69M`) · Expenditure: **₱304,016,688.48** (`₱304.02M`) · Total Assets: **₱837,070,713.98** (`₱837.07M`) · Total Liabilities: **₱162,550,688.32** (`₱162.55M`) · 2024 Good Financial Housekeeping passer | COA CY 2024 AAR (`coa.gov.ph`) / BLGF |
+| **COA / BLGF CY 2024 Fiscal Data** | Revenue: **₱355,691,548.39** (`₱355.69M`) · Expenses: **₱294,425,000** (`₱294.43M`) · Total Assets: **₱837,070,713.98** (`₱837.07M`) · Total Liabilities: **₱162,550,688.32** (`₱162.55M`) · 2024 Good Financial Housekeeping passer | COA CY 2024 AFR Vol. I / AAR (`coa.gov.ph`) / BLGF |
 | **Poverty Incidence (2023)** | **13.58%** | PSA Small Area Estimates |
 | **Registered Voters (2025)** | **47,867** (`60` clustered precincts; `40,545` voted — `84.70%` turnout on May 12, 2025) | COMELEC May 12, 2025 |
 | **Native Languages** | **Kapampangan**, Tagalog (Filipino), Ilocano, and **Ayta Mag-Antsi** | PSA / Regional Profile |
