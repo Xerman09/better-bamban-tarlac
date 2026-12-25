@@ -7,12 +7,12 @@
     "type": "git",
     "url": "https://github.com/Xerman09/better-bamban-tarlac.git"
   },
-  "homepage": "https://betterbamban.org",
+  "homepage": "https://bamban.bettertarlac.org",
   "scripts": {
     "verify": "node scripts/verify-pr-gate.js",
     "generate:logo": "node scripts/generate_bamban_logo.js",
     "sync:news": "node scripts/sync-bamban-news.js",
-    "sync:seo": "node scripts/sync-seo-domain.js https://betterbamban.org"
+    "sync:seo": "node scripts/sync-seo-domain.js https://bamban.bettertarlac.org"
   },
   "keywords": [
     "bamban-tarlac",

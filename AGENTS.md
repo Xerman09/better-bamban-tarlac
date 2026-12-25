@@ -1,6 +1,6 @@
 # AGENTS.md — BetterBamban (Municipality of Bamban, Tarlac)
 
-This repository powers **BetterBamban** (`betterbamban.org`), an open, zero-framework civic portal for the **Municipality of Bamban, Tarlac** (Central Luzon / Region III, ZIP `2317`, PSGC `0306902000`, 15 official barangays).
+This repository powers **BetterBamban** (`bamban.bettertarlac.org`), an open, zero-framework civic portal for the **Municipality of Bamban, Tarlac** (Central Luzon / Region III, ZIP `2317`, PSGC `0306902000`, 15 official barangays).
 
 ## Core Engineering & Civic Data Rules
 

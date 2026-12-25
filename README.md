@@ -2,7 +2,7 @@
 
 An open, zero-framework, volunteer-built civic portal for the **Municipality of Bamban, Tarlac** (Central Luzon / Region III · ZIP `2317` · PSGC `0306902000` · 15 Official Barangays).
 
-- **Live Domain:** [betterbamban.org](https://betterbamban.org)
+- **Live Domain:** [bamban.bettertarlac.org](https://bamban.bettertarlac.org)
 - **Official LGU News Portal:** [elgu-bamban-tarlac-news.e.gov.ph/home](https://elgu-bamban-tarlac-news.e.gov.ph/home)
 - **Official eLGU Online Services:** [elgu-bamban-tarlac.e.gov.ph](https://elgu-bamban-tarlac.e.gov.ph/)
 - **Official LGU Facebook:** [facebook.com/LGUBambanTarlac](https://www.facebook.com/LGUBambanTarlac)
@@ -29,5 +29,5 @@ node scripts/generate_bamban_logo.js
 node scripts/sync-bamban-news.js
 
 # Sync canonical domain, sitemap.xml, and robots.txt
-node scripts/sync-seo-domain.js https://betterbamban.org
+node scripts/sync-seo-domain.js https://bamban.bettertarlac.org
 ```

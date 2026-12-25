@@ -3,7 +3,7 @@
 
 /**
  * Fetches up to 6 verified Google News RSS headlines strictly about Municipality of Bamban, Tarlac.
- * Guardrail G7: User-Agent uses betterbamban.org.
+ * Guardrail G7: User-Agent uses bamban.bettertarlac.org.
  * Guardrail G8: Filters mojibake, corrupted, or truncated upstream headlines and excludes
  * San Clemente (Brgy. Bamban), Bambang (Nueva Vizcaya), Infanta (Pangasinan), and template leftovers.
  */
@@ -70,7 +70,7 @@ function parseItems(xml) {
 (async () => {
   try {
     const res = await fetch(RSS_URL, {
-      headers: { 'User-Agent': 'BetterBambanBot/1.0 (+https://betterbamban.org)' },
+      headers: { 'User-Agent': 'BetterBambanBot/1.0 (+https://bamban.bettertarlac.org)' },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = await res.text();

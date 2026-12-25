@@ -5,11 +5,11 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const rawOrigin = process.argv[2] || 'https://betterbamban.org';
+const rawOrigin = process.argv[2] || 'https://bamban.bettertarlac.org';
 const origin = rawOrigin.replace(/\/+$/, '');
 
 if (!/^https:\/\/[a-z0-9.-]+$/i.test(origin)) {
-  console.error('Usage: node scripts/sync-seo-domain.js https://betterbamban.org');
+  console.error('Usage: node scripts/sync-seo-domain.js https://bamban.bettertarlac.org');
   process.exit(1);
 }
 

@@ -6,7 +6,7 @@ const path = require('path');
 const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..');
-const EXPECTED_DOMAIN = 'betterbamban.org';
+const EXPECTED_DOMAIN = 'bamban.bettertarlac.org';
 
 const errors = [];
 const warnings = [];
