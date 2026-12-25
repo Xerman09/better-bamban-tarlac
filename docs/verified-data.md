@@ -54,7 +54,7 @@
 | 12 | **San Roque** | 11,986 | 12,190 | 2,932 | 4 | Urban; 3rd largest |
 | 13 | **San Vicente** | 3,772 | 4,152 | 1,738 | 2 | Rural / Upland (western Zambales foothills; Bangot River) |
 | 14 | **Santo Niño** | 2,419 | 2,322 | 2,284 | 3 | Rural / Upland |
-| 15 | **Virgen de los Remedios (Pacalcal)** | 2,870 | 3,147 | 1,949 | 3 | Urban (renamed from Pacalcal via RA 6829) |
+| 15 | **Virgen de los Remedios (Pacalcal)** | 2,870 | 3,147 | 1,949 | 3 | Urban (statutorily renamed from Pacalcal to *Barangay de los Remedios* via RA 6829) |
 | **Total** | **15 Barangays** | **78,260** | **81,012** | **47,867** | **60** | **0 Discrepancy Verified (Guardrail G8)** |
 
 ---

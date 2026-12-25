@@ -23,7 +23,7 @@
     { title: 'Barangay San Roque', meta: 'Pop 12,190 (2024) · 11,986 (2020) · 2,932 voters · 3rd largest; Urban', category: 'Barangay', href: '#explore-by-barangay', brgy: 'San Roque' },
     { title: 'Barangay San Vicente', meta: 'Pop 4,152 (2024) · 3,772 (2020) · 1,738 voters · Upland; Zambales foothills & Bangot River', category: 'Barangay', href: '#explore-by-barangay', brgy: 'San Vicente' },
     { title: 'Barangay Santo Niño', meta: 'Pop 2,322 (2024) · 2,419 (2020) · 2,284 voters · Rural / Upland', category: 'Barangay', href: '#explore-by-barangay', brgy: 'Santo Niño' },
-    { title: 'Barangay Virgen de los Remedios (Pacalcal)', meta: 'Pop 3,147 (2024) · 2,870 (2020) · 1,949 voters · Urban (RA 6829)', category: 'Barangay', href: '#explore-by-barangay', brgy: 'Virgen de los Remedios (Pacalcal)' },
+    { title: 'Barangay Virgen de los Remedios (Pacalcal)', meta: 'Pop 3,147 (2024) · 2,870 (2020) · 1,949 voters · Urban (statutorily Barangay de los Remedios, RA 6829)', category: 'Barangay', href: '#explore-by-barangay', brgy: 'Virgen de los Remedios (Pacalcal)' },
 
     // 2025-2028 Elected Officials (COMELEC May 12, 2025 — 60/60 Precincts)
     { title: 'Hon. Jose "Joey" Mallari Salting Jr.', meta: 'Municipal Mayor (2025–2028) · NPC · 23,920 votes', category: 'Official', href: '#leadership-section' },
