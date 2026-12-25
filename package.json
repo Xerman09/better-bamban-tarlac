@@ -1,0 +1,28 @@
+{
+  "name": "betterbamban",
+  "version": "1.0.0",
+  "description": "BetterBamban — Civic Portal for the Municipality of Bamban, Tarlac",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/better-bamban-tarlac.git"
+  },
+  "homepage": "https://betterbamban.org",
+  "scripts": {
+    "verify": "node scripts/verify-pr-gate.js",
+    "generate:logo": "node scripts/generate_bamban_logo.js",
+    "sync:news": "node scripts/sync-bamban-news.js",
+    "sync:seo": "node scripts/sync-seo-domain.js https://betterbamban.org"
+  },
+  "keywords": [
+    "bamban-tarlac",
+    "tarlac",
+    "better-lgu",
+    "civic-tech",
+    "philippines",
+    "open-data",
+    "transparency",
+    "central-luzon"
+  ],
+  "license": "MIT"
+}
