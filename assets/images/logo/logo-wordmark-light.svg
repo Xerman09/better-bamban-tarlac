@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" width="300" height="64" role="img" aria-label="BetterBamban — Bamban, Tarlac">
+  <g>
+  <defs>
+    <linearGradient id="bamban-navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#002370" />
+      <stop offset="100%" stop-color="#0032a0" />
+    </linearGradient>
+    <linearGradient id="bamban-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe055" />
+      <stop offset="100%" stop-color="#f2c91d" />
+    </linearGradient>
+  </defs>
+  <!-- Civic Shield Base -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bamban-navy)" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="11.5" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" />
+  <!-- Zambales Foothills Geometric Ridge -->
+  <path d="M12 41 L24 27 L32 34 L42 23 L52 41 Z" fill="rgba(255,255,255,0.16)" />
+  <!-- Stylized Bamban Plant (Donax canniformis) Twin Leaves & Central Stem -->
+  <path d="M32 42 L32 16" stroke="url(#bamban-gold)" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M32 33 C23 30 18 23 18 16 C25 17 30 23 32 33 Z" fill="url(#bamban-gold)" />
+  <path d="M32 33 C41 30 46 23 46 16 C39 17 34 23 32 33 Z" fill="url(#bamban-gold)" />
+  <circle cx="32" cy="14" r="3" fill="#ffffff" />
+  <!-- Parua / Sacobia-Bamban River Gateway Waves -->
+  <path d="M13 46 Q22.5 41.5 32 46 T51 46" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M17 51.5 Q24.5 48 32 51.5 T47 51.5" fill="none" stroke="rgba(242,201,29,0.85)" stroke-width="2" stroke-linecap="round" />
+</g>
+  <text x="74" y="34" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="-0.4">Better<tspan fill="#f2c91d">Bamban</tspan></text>
+  <text x="75" y="51" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.2" font-weight="600" fill="#cbd5e1" letter-spacing="0.8">BAMBAN, TARLAC · ZIP 2317</text>
+</svg>
