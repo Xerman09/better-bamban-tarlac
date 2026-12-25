@@ -89,7 +89,8 @@
 
 * **June 30, 2013 – June 30, 2022:** **Hon. Jose Antonio T. Feliciano** *(three consecutive terms: 2013–2016, 2016–2019, 2019–2022)*
 * **June 30, 2022 – August 13, 2024 *(De facto; tenure nullified June 27, 2025)*:** **Alice L. Guo (Guo Hua Ping)** *(suspended June 3, 2024; dismissed by Office of the Ombudsman August 13, 2024; tenure legally voided June 27, 2025)*
-* **August 14, 2024 – June 30, 2025 *(Acting Mayor)*:** **Hon. Eraño "Erdy" Timbang** *(took oath of office August 14, 2024 before Interior Secretary Benjamin Abalos Jr.)*
+* **August 14, 2024 – November 2024 *(Acting Mayor)*:** **Hon. Eraño "Erdy" Timbang** *(took oath of office August 14, 2024 before Interior Secretary Benjamin Abalos Jr. for a 3-month interim term while Vice Mayor Anunciacion served a 3-month Ombudsman suspension)*
+* **November 2024 – June 30, 2025 *(Acting Mayor / OIC)*:** **Hon. Leonardo "Ding" C. Anunciacion** *(previously served as OIC from June 2024 during Guo's preventive suspension; returned upon completion of his 3-month Ombudsman suspension)*
 * **June 30, 2025 – Present:** **Hon. Jose "Joey" Mallari Salting Jr.**
 * *(Pre-2013 mayors omitted until exact official service years are confirmed from LGU Bamban archival records per Guardrail G4.)*
 
